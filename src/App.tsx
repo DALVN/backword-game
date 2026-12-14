@@ -275,7 +275,6 @@ function App() {
   
       setGuess('')
     } else {
-      setFeedback('Not quite. Try again!')
       setGuess('')
       guessInputRef.current?.focus()
     }
